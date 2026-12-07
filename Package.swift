@@ -7,12 +7,12 @@ let package = Package(
     products: [
         .library(
             name: "FullAuth",
-            targets: ["FullAuthStage"]),
+            targets: ["FullAuth"]),
     ],
     targets: [
         .binaryTarget(
-            name: "FullAuthStage",
-            url: "https://pods.regulaforensics.com/Stage/FullAuthStage/9.11.22051/DocumentReaderCoreStage_fullauth_9.11.22051.zip",
-            checksum: "8dcdd997b5fe0dc0e5d637bee8b50443378613a3fbfcb467ef991dd324d4777d"),
+            name: "FullAuth",
+            url: "https://pods.regulaforensics.com/FullAuth/9.11.22081/DocumentReaderCore_fullauth_9.11.22081.zip",
+            checksum: "3fa1c6ff062df3968ee36b255bd974ed3fc6180eb0fec0101b7f7e5ded91e2b2"),
     ]
 )
